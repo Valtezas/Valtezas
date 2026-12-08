@@ -41,7 +41,7 @@
   align="right"
   alt="Samurai GIF"
   src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/samurai.gif"
-  width="280"
+  width="320"
 />
 
 <p align="center">
@@ -66,30 +66,7 @@
     alt="GitHub Streak"
   />
 
-  <img
-    width="400px"
-    src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/metrics-stats.svg"
-    alt="Profile Metrics"
-  />
-
-  <img
-    width="400px"
-    src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/metrics-repository.svg"
-    alt="Repository Metrics"
-  />
-
-  <img
-    width="400px"
-    src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/metrics-activity.svg"
-    alt="Activity Metrics"
-  />
 </p>
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Valtezas&theme=high-contrast&hide_border=true&area=true"
-  alt="GitHub Activity Graph"
-  width="100%"
-/>
 
 <br clear="both" />
 
@@ -100,73 +77,25 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Azure" />
+      <img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java" />
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=bootstrap" width="40" height="40" alt="Bootstrap" />
+      <img src="https://skillicons.dev/icons?i=spring" width="40" height="40" alt="Spring Boot" />
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="40" height="40" alt="C++" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="40" height="40" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5" />
+      <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML" />
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS" />
     </td>
-  </tr>
-
-  <tr>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" />
+      <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" />
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="40" height="40" alt="Oracle" />
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="40" height="40" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="40" height="40" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="40" height="40" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=bash" width="40" height="40" alt="Bash" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code" />
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" width="40" height="40" alt="React" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=gitlab" width="40" height="40" alt="GitLab" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js" />
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="40" height="40" />
+      <img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" />
     </td>
   </tr>
 </table>
