@@ -38,7 +38,12 @@
 </div>
 
 <div>
-  <img align="right" alt="GIF" src=".github/assets/samurai4.png" width="200" height="100%" />
+  <img
+    align="right"
+    alt="Samurai GIF"
+    src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/samurai.gif"
+    width="200"
+  />
 </div>
 
 <br clear="both" />
