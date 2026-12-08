@@ -37,18 +37,12 @@
 
 </div>
 
-<div>
-  <img
-    align="right"
-    alt="Samurai GIF"
-    src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/samurai.gif"
-    width="200"
-  />
-</div>
-
-<br clear="both" />
-
-<img align="right" width="260" src=".github/assets/kenkankei_cmp.png" />
+<img
+  align="right"
+  alt="Samurai GIF"
+  src="https://raw.githubusercontent.com/Valtezas/Valtezas/main/.github/assets/samurai.gif"
+  width="280"
+/>
 
 <p align="center">
   <br/><br/>
