@@ -1,3 +1,4 @@
+
 name: GitHub Metrics
 
 on:
@@ -13,6 +14,7 @@ jobs:
       contents: write
 
     steps:
+      # 1. Métricas gerais
       - name: Generate main GitHub Metrics
         uses: lowlighter/metrics@latest
         with:
@@ -26,6 +28,7 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
+      # 2. Métricas de linguagens
       - name: Generate language metrics
         uses: lowlighter/metrics@latest
         with:
@@ -40,6 +43,7 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_details: percentage, bytes-size
 
+      # 3. Métricas de repositórios
       - name: Generate repository metrics
         uses: lowlighter/metrics@latest
         with:
@@ -53,6 +57,7 @@ jobs:
           plugin_repositories_pinned: 6
           plugin_repositories_starred: 0
 
+      # 4. Métricas de atividade
       - name: Generate activity metrics
         uses: lowlighter/metrics@latest
         with:
